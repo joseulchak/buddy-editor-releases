@@ -1,16 +1,16 @@
 {
   "payload": {
     "kind": "buddy-update",
-    "version": "4.0.1",
-    "zxpUrl": "https://github.com/joseulchak/buddy-editor-releases/releases/download/v4.0.1/BuddyEditor-4.0.1.zxp",
+    "version": "4.0.2",
+    "zxpUrl": "https://github.com/joseulchak/buddy-editor-releases/releases/download/v4.0.2/BuddyEditor-4.0.2.zxp",
     "notes": {
-      "pt": "- As abas Palavrões e Legendas ficam ocultas por enquanto. O painel mostra Podcast, Silêncios, Zoom e Ângulos.",
-      "en": "- The Profanity and Captions tabs are hidden for now. The panel shows Podcast, Silences, Zoom and Angles."
+      "pt": "- Podcast, Silêncios, Zoom e Ângulos: quando o áudio de uma trilha vem de um arquivo multicanal (por exemplo, 12 canais), o Buddy agora avisa que pode estar lendo os canais errados e indica o Render and Replace para deixar o clipe estéreo.",
+      "en": "- Podcast, Silences, Zoom and Angles: when a track's audio comes from a multichannel file (for example, 12 channels), Buddy now warns that it may read the wrong channels and points to Render and Replace to make the clip plain stereo."
     },
-    "publishedAt": "2026-11-09T16:47:57.263Z",
+    "publishedAt": "2026-12-02T14:01:03.510Z",
     "sha256": {
-      "zxp": "5d7bcf089f3418a4dc4ea46e789aa4d15a1dea56d01d97e9f8aaa8a49003e769"
+      "zxp": "94e361a3478c6dfd9a08807fe47c86d9e764edfafbe1ea29ce56b5d883304c8a"
     }
   },
-  "signature": "YeokX0VR7A+BX4Fyby4tke7AFqW9czcWsOL64lkV5roxI2ghT4nNf5Hbzxd+3b40kYIIAkinyht8CBdTxJsOAw=="
+  "signature": "d7JxdxI043wgvqgC5791Ael8dxTPerTEccoP9YWA09T1lUvU+IX1i6UKfEN1u53EDLk1H8HHQKsdatA922qcCA=="
 }
