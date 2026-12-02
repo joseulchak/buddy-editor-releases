@@ -1,16 +1,16 @@
 {
   "payload": {
     "kind": "buddy-update",
-    "version": "4.0.4",
-    "zxpUrl": "https://github.com/joseulchak/buddy-editor-releases/releases/download/v4.0.4/BuddyEditor-4.0.4.zxp",
+    "version": "4.0.5",
+    "zxpUrl": "https://github.com/joseulchak/buddy-editor-releases/releases/download/v4.0.5/BuddyEditor-4.0.5.zxp",
     "notes": {
-      "pt": "Buddy Editor 4.0.4",
-      "en": "Buddy Editor 4.0.4"
+      "pt": "Buddy Editor 4.0.5",
+      "en": "Buddy Editor 4.0.5"
     },
-    "publishedAt": "2026-12-02T14:15:05.622Z",
+    "publishedAt": "2026-12-02T14:22:54.085Z",
     "sha256": {
-      "zxp": "f1e6e4cfbede4806312848b87f9b5ca4adb1984974b13873ecdeb868f355adbc"
+      "zxp": "c26c33762f571c4dd72ea0f9c6f5721332f7d09e3479e23a8846ae616b8dff0a"
     }
   },
-  "signature": "RdaQ6qyW+zOO4ZkFmVKnPlg7lSMCnTINMbqz+C1+J+wGsWsoTlFbeloqrpdnch+/ulNKRlIF+zQLXy8ed8BECQ=="
+  "signature": "9z2basGHXUD5Bb0M6EW/xjv0tMTLbcbw4jYZMbE1KqNJSOiSXguigYlNfDIK4P61cl3leGqyuIld6rqSddypAA=="
 }
